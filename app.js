@@ -8,9 +8,9 @@
 
 require("dotenv").config();
 
-const firstNumber = +process.env.FIRST;
-const secondNumber = +process.env.SECOND;
-const operation = process.env.OPERATION;
+const firstNumber = +process.argv[2];
+const secondNumber = +process.argv[4];
+const operation = process.argv[3];
 
 let result;
 switch (operation) {
